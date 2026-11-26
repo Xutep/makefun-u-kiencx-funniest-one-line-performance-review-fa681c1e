@@ -7,10 +7,11 @@ network access, no input read.
 
 import os
 
-LINE = (
-    "Rating: Exceeds Expectations \u2014 delegated his entire job to me, "
-    "then listed 'AI management' on his r\u00e9sum\u00e9 and asked for a raise."
-)
+SETUP = "Rating: Exceeds Expectations \u2014 delegated his entire job to me, "
+PUNCH = "then listed 'AI management' on his r\u00e9sum\u00e9 and asked for a raise."
+
+# Setup in the language of a performance review, punch on the last word.
+LINE = SETUP + PUNCH
 
 
 def main() -> None:
